@@ -1,0 +1,23 @@
+
+[23:03:48 UTC] [INFO] Starting CE image metadata processing | Context: {"total_attachments":47,"offset":"40","chunk_size":10}
+[23:03:48 UTC] [INFO] Processing CE image batch | Context: {"batch_size":7,"offset":"40"}
+[23:03:48 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1895,"file":"client-logo-3.png"}
+[23:03:48 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1896,"file":"client-logo-4.png"}
+[23:03:48 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1897,"file":"client-logo-5.png"}
+[23:03:48 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1898,"file":"client-logo-1.png"}
+[23:03:48 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1899,"file":"client-logo-2.png"}
+[23:03:48 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1986,"file":"traveller-free-img-4-scaled.png"}
+[23:03:56 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":2193,"file":"demo-screenshot.jpg"}
+[23:03:57 UTC] [SUCCESS] CE image batch processing completed | Context: {"successful":7,"errors":0,"new_offset":50}
+[23:03:57 UTC] [INFO] Starting CE image metadata processing | Context: {"total_attachments":47,"offset":50,"chunk_size":10}
+[23:03:57 UTC] [INFO] Processing CE image batch | Context: {"batch_size":0,"offset":50}
+[23:03:57 UTC] [SUCCESS] CE image batch processing completed | Context: {"successful":0,"errors":0,"new_offset":60}
+[23:03:57 UTC] [INFO] ---- Processing Images from Widgets -----
+[23:03:57 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/logo-w2x-300x105.png
+[23:03:57 UTC] [INFO] Image already exists in media library (ID: 1330), skipping download
+[23:03:57 UTC] [INFO] ---- Processing Contact Form Mapping from Text Widgets -----
+[23:03:57 UTC] [INFO] ---- Processing Contact Form Mapping from WP Forms Widgets -----
+[23:03:57 UTC] [INFO] ---- Processing batch process for Customizer start ----
+[23:03:57 UTC] [INFO] Starting image import for URL: http://localhost:8081/kat/wp-content/uploads/2018/12/img03-free-img.jpg
+[23:03:57 UTC] [WARNING] Invalid image URL provided: http://localhost:8081/kat/wp-content/uploads/2018/12/img03-free-img.jpg
+[23:03:57 UTC] [INFO] ---- Processing batch process for Customizer done ----

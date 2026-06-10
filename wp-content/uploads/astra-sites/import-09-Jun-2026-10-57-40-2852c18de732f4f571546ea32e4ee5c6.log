@@ -1,0 +1,711 @@
+
+[23:00:09 UTC] [SUCCESS] {"required_plugins":{"active":[{"slug":"ultimate-addons-for-gutenberg","init":"ultimate-addons-for-gutenberg\/ultimate-addons-for-gutenberg.php","name":"Spectra"}],"inactive":[],"notinstalled":[]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[{"slug":"ultimate-addons-for-gutenberg","init":"ultimate-addons-for-gutenberg\/ultimate-addons-for-gutenberg.php","name":"Spectra"}],"inactive":[],"notinstalled":[]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[23:00:15 UTC] [SUCCESS] {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"D:\\xampp\\htdocs\\kat\/wp-content\/uploads"} | Context: {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"D:\\xampp\\htdocs\\kat\/wp-content\/uploads"}
+[23:00:30 UTC] [SUCCESS] {"required_plugins":{"active":[{"slug":"ultimate-addons-for-gutenberg","init":"ultimate-addons-for-gutenberg\/ultimate-addons-for-gutenberg.php","name":"Spectra"}],"inactive":[],"notinstalled":[{"name":"SureRank","slug":"surerank","init":"surerank\/surerank.php","optional":true,"action":"http:\/\/localhost:8081\/kat\/wp-admin\/update.php?action=install-plugin&plugin=surerank&_wpnonce=0b68f67471"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[{"slug":"ultimate-addons-for-gutenberg","init":"ultimate-addons-for-gutenberg\/ultimate-addons-for-gutenberg.php","name":"Spectra"}],"inactive":[],"notinstalled":[{"name":"SureRank","slug":"surerank","init":"surerank\/surerank.php","optional":true,"action":"http:\/\/localhost:8081\/kat\/wp-admin\/update.php?action=install-plugin&plugin=surerank&_wpnonce=0b68f67471"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[23:00:52 UTC] [INFO] Starting import process | Context: {"template_type":"classic","uuid":""}
+[23:00:52 UTC] [INFO] Started Import Process
+[23:00:52 UTC] [INFO] # System Details: 
+[23:00:52 UTC] [INFO] Debug Mode 		: Disabled
+[23:00:52 UTC] [INFO] Operating System 	: WINNT
+[23:00:52 UTC] [INFO] Software 		: Apache/2.4.41 (Win64) OpenSSL/1.1.1c PHP/7.4.2
+[23:00:52 UTC] [INFO] MySQL version 		: 8.0.42
+[23:00:52 UTC] [INFO] XML Reader 		: Yes
+[23:00:52 UTC] [INFO] PHP Version 		: 7.4.2
+[23:00:52 UTC] [INFO] PHP Max Input Vars 	: 1000
+[23:00:52 UTC] [INFO] PHP Max Post Size 	: 40M
+[23:00:52 UTC] [INFO] PHP Extension GD 	: Yes
+[23:00:52 UTC] [INFO] PHP Max Execution Time 	: 120
+[23:00:52 UTC] [INFO] Max Upload Size 	: 40 MB
+[23:00:52 UTC] [INFO] Memory Limit 		: Current memory limit 40M. We recommend setting memory to at least 64M.
+[23:00:52 UTC] [INFO] Checking if plugin directory clearing is needed
+[23:00:52 UTC] [INFO] Timezone 		: 0
+[23:00:52 UTC] [INFO] 
+-----
+
+[23:00:52 UTC] [INFO] Importing Started! - 23:00:52 UTC
+[23:00:52 UTC] [INFO] ---
+
+[23:00:52 UTC] [INFO] WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+[23:00:52 UTC] [INFO] https://wpastra.com/docs/?p=1314&utm_source=demo-import-panel&utm_campaign=import-error&utm_medium=wp-dashboard
+
+[23:00:52 UTC] [INFO] ---
+
+[23:00:52 UTC] [SUCCESS] Import process start flag set successfully | Context: {"template_type":"classic"}
+[23:00:56 UTC] [INFO] Image subsizes deferral enabled for import
+[23:00:57 UTC] [INFO] Image subsizes deferral enabled for import
+[23:00:58 UTC] [INFO] Image subsizes deferral enabled for import
+[23:01:14 UTC] [INFO] Image subsizes deferral enabled for import
+[23:01:15 UTC] [INFO] Image subsizes deferral enabled for import
+[23:01:15 UTC] [INFO] Image subsizes deferral enabled for import
+[23:01:17 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[23:01:17 UTC] [INFO] Checking if plugin directory clearing is needed
+[23:01:17 UTC] [INFO] Plugin install clear directory enabled - Will clear destination directory
+[23:01:17 UTC] [INFO] Plugin install clear directory options returned
+[23:01:24 UTC] [INFO] Image subsizes deferral enabled for import
+[23:01:26 UTC] [INFO] All required plugins verified successfully.
+[23:01:32 UTC] [INFO] Image subsizes deferral enabled for import
+[23:01:33 UTC] [FATAL] There was an error on website: Uncaught Error - Class 'SureRank\Inc\Functions\Defaults' not found | Context: {"error_type":"Uncaught Error","message":"Class 'SureRank\\Inc\\Functions\\Defaults' not found","file":"D:\\xampp\\htdocs\\kat\\wp-content\\plugins\\surerank\\loader.php","line":656,"trace":"#0 D:\\xampp\\htdocs\\kat\\wp-content\\plugins\\surerank\\loader.php(548): SureRank\\Loader->load_components(Array)\n#1 D:\\xampp\\htdocs\\kat\\wp-content\\plugins\\surerank\\loader.php(144): SureRank\\Loader->load_core_components()\n#2 D:\\xampp\\htdocs\\kat\\wp-includes\\class-wp-hook.php(341): SureRank\\Loader->setup('')\n#3 D:\\xampp\\htdocs\\kat\\wp-includes\\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)\n#4 D:\\xampp\\htdocs\\kat\\wp-includes\\plugin.php(522): WP_Hook->do_action(Array)\n#5 D:\\xampp\\htdocs\\kat\\wp-settings.php(771): do_action('init')\n#6 D:\\xampp\\htdocs\\kat\\wp-config.php(104): require_once('D:\\\\xampp\\\\htdocs...')\n#7 D:\\xampp\\htdocs\\kat\\wp-load.php(50): require_once('D:\\\\xampp\\\\htdocs...')\n#8 D:\\xampp\\htdocs\\kat\\wp-admin\\admin-ajax.php(22): require_once('D:\\\\xampp\\\\htdocs...')\n#9 {main}"}
+[23:01:38 UTC] [INFO] Image subsizes deferral enabled for import
+[23:01:39 UTC] [INFO] ---
+
+[23:01:39 UTC] [INFO] Starting import customizer settings
+[23:01:39 UTC] [INFO] Importing customizer settings | Context: {"settings_count":0}
+[23:01:39 UTC] [INFO] Fetched customizer data from site data | Context: {"settings_count":2}
+[23:01:39 UTC] [INFO] Starting customizer settings import | Context: {"settings_count":2}
+[23:01:39 UTC] [INFO] Validating customizer data keys | Context: {"keys":["astra-settings","custom-css"]}
+[23:01:39 UTC] [INFO] Old customizer data backed up
+[23:01:39 UTC] [SUCCESS] Astra theme settings updated | Context: {"option_key":"astra-settings"}
+[23:01:39 UTC] [SUCCESS] Custom CSS updated | Context: {"option_key":"custom-css"}
+[23:01:39 UTC] [SUCCESS] Customizer settings import completed successfully
+[23:01:39 UTC] [SUCCESS] Customizer settings imported successfully
+[23:01:41 UTC] [INFO] Image subsizes deferral enabled for import
+[23:01:42 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[23:01:43 UTC] [INFO] Image subsizes deferral enabled for import
+[23:01:45 UTC] [INFO] ---
+
+[23:01:45 UTC] [INFO] Starting import Spectra settings
+[23:01:45 UTC] [INFO] Starting Spectra settings import | Context: {"settings_count":28}
+[23:01:45 UTC] [SUCCESS] Spectra settings imported successfully
+[23:01:45 UTC] [SUCCESS] Spectra settings imported successfully. | Context: {"message":"Spectra settings imported successfully.","url":""}
+[23:01:48 UTC] [INFO] Image subsizes deferral enabled for import
+[23:01:50 UTC] [INFO] Image subsizes deferral enabled for import
+[23:01:51 UTC] [INFO] ---
+
+[23:01:52 UTC] [INFO] Starting XML preparation process
+[23:01:52 UTC] [INFO] Starting XML data preparation | Context: {"wxr_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/698\/wxr.xml"}
+[23:01:52 UTC] [INFO] info | Context: {"url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/698\/wxr.xml","host":"websitedemos.net"}
+[23:01:52 UTC] [INFO] WXR URL validation passed
+[23:01:52 UTC] [INFO] Starting XML file download | Context: {"url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/698\/wxr.xml"}
+[23:01:52 UTC] [INFO] info | Context: {"file_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/698\/wxr.xml","timeout_seconds":300}
+[23:01:55 UTC] [INFO] success | Context: {"file_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/698\/wxr.xml","file_size":28271706,"uploaded_file":"D:\\xampp\\htdocs\\kat\/wp-content\/uploads\/2026\/06\/wxr.xml"}
+[23:01:55 UTC] [SUCCESS] XML file downloaded successfully | Context: {"file_path":"D:\\xampp\\htdocs\\kat\/wp-content\/uploads\/2026\/06\/wxr.xml"}
+[23:01:55 UTC] [INFO] Inserting XML file as attachment | Context: {"filename":"wxr.xml"}
+[23:01:55 UTC] [INFO] Image subsizes deferral enabled for import
+[23:01:55 UTC] [SUCCESS] XML attachment created | Context: {"post_id":35}
+[23:01:55 UTC] [INFO] Generating attachment metadata | Context: {"post_id":35}
+[23:01:55 UTC] [INFO] Parsing XML data from file | Context: {"post_id":35}
+[23:01:55 UTC] [INFO] info | Context: {"xml_file_path":"D:\\xampp\\htdocs\\kat\/wp-content\/uploads\/2026\/06\/wxr.xml","xml_post_id":35}
+[23:01:57 UTC] [INFO] success | Context: {"xml_file_path":"D:\\xampp\\htdocs\\kat\/wp-content\/uploads\/2026\/06\/wxr.xml","post_count":322,"media_count":47,"author_count":5,"comment_count":0,"term_count":115}
+[23:01:57 UTC] [SUCCESS] XML data preparation completed successfully | Context: {"post_id":35,"has_data":true}
+[23:02:01 UTC] [INFO] Image subsizes deferral enabled for import
+[23:02:03 UTC] [INFO] info | Context: {"xml_url_provided":false}
+[23:02:03 UTC] [INFO] info | Context: {"xml_url":"D:\\xampp\\htdocs\\kat\/wp-content\/uploads\/2026\/06\/wxr.xml","file_size":28271706}
+[23:02:27 UTC] [INFO] success | Context: {"post_id":255,"post_type":"post","original_id":255,"post_title":"The Ultimate Road Trip Packing List"}
+[23:02:28 UTC] [INFO] success | Context: {"post_id":736,"post_type":"post","original_id":736,"post_title":"The Best Places to Stay in Moorea, Tahiti"}
+[23:02:28 UTC] [INFO] success | Context: {"post_id":737,"post_type":"post","original_id":737,"post_title":"10 of the Safest Caribbean Islands"}
+[23:02:28 UTC] [INFO] success | Context: {"post_id":738,"post_type":"post","original_id":738,"post_title":"Telluride, Colorado Travel Guide + Packing Tips"}
+[23:02:29 UTC] [INFO] success | Context: {"post_id":739,"post_type":"post","original_id":739,"post_title":"What to see in Bali: 9 Off The Path Bali highlights for adventurers!"}
+[23:02:29 UTC] [INFO] success | Context: {"post_id":1718,"post_type":"page","original_id":1718,"post_title":"Home"}
+[23:02:30 UTC] [INFO] success | Context: {"post_id":1720,"post_type":"page","original_id":1720,"post_title":"About"}
+[23:02:30 UTC] [INFO] success | Context: {"post_id":1722,"post_type":"page","original_id":1722,"post_title":"Blog"}
+[23:02:31 UTC] [INFO] success | Context: {"post_id":1724,"post_type":"page","original_id":1724,"post_title":"Destination"}
+[23:02:31 UTC] [INFO] success | Context: {"post_id":1727,"post_type":"nav_menu_item","original_id":1727,"post_title":""}
+[23:02:31 UTC] [INFO] success | Context: {"post_id":1728,"post_type":"nav_menu_item","original_id":1728,"post_title":""}
+[23:02:31 UTC] [INFO] success | Context: {"post_id":1729,"post_type":"nav_menu_item","original_id":1729,"post_title":""}
+[23:02:31 UTC] [INFO] success | Context: {"post_id":1742,"post_type":"custom_css","original_id":1742,"post_title":"astra"}
+[23:02:40 UTC] [INFO] success | Context: {"post_id":740,"post_type":"post","original_id":740,"post_title":"\u201cThe Ultimate Packing List for Campers\u201d is locked"}
+[23:02:40 UTC] [INFO] success | Context: {"post_id":914,"post_type":"post","original_id":914,"post_title":"My go-to ways to get more off the beaten track while traveling"}
+[23:02:41 UTC] [INFO] success | Context: {"post_id":1944,"post_type":"wp_global_styles","original_id":1944,"post_title":"Custom Styles"}
+[23:02:41 UTC] [INFO] success | Context: {"xml_url":"D:\\xampp\\htdocs\\kat\/wp-content\/uploads\/2026\/06\/wxr.xml"}
+[23:02:45 UTC] [INFO] Image subsizes deferral enabled for import
+[23:02:45 UTC] [INFO] Image subsizes deferral enabled for import
+[23:02:46 UTC] [INFO] ---
+
+[23:02:46 UTC] [INFO] Starting import options
+[23:02:46 UTC] [INFO] Importing site options | Context: {"options":[]}
+[23:02:46 UTC] [INFO] Starting site options import | Context: {"options_count":62}
+[23:02:46 UTC] [INFO] Old site options backed up
+[23:02:46 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_product_attributes"}
+[23:02:46 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_product_attributes"}
+[23:02:46 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_product_cat_list"}
+[23:02:46 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_product_cat_list"}
+[23:02:46 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_product_cat"}
+[23:02:46 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_product_cat"}
+[23:02:46 UTC] [INFO] Processing option | Context: {"option_name":"custom_logo"}
+[23:02:46 UTC] [INFO] Importing custom logo | Context: {"logo_id":"https:\/\/websitedemos.net\/travel-08\/wp-content\/uploads\/sites\/698\/2019\/05\/logo-1x.png"}
+[23:02:46 UTC] [INFO] info | Context: {"url":"https:\/\/websitedemos.net\/travel-08\/wp-content\/uploads\/sites\/698\/2019\/05\/logo-1x.png"}
+[23:02:46 UTC] [INFO] info | Context: {"url":"https:\/\/websitedemos.net\/travel-08\/wp-content\/uploads\/sites\/698\/2019\/05\/logo-1x.png","sha1":"6484535788a752a4acb9202b1797075fc3940401"}
+[23:02:46 UTC] [INFO] info | Context: {"url":"https:\/\/websitedemos.net\/travel-08\/wp-content\/uploads\/sites\/698\/2019\/05\/logo-1x.png","sha1":"6484535788a752a4acb9202b1797075fc3940401"}
+[23:02:46 UTC] [INFO] success | Context: {"url":"https:\/\/websitedemos.net\/travel-08\/wp-content\/uploads\/sites\/698\/2019\/05\/logo-1x.png","attachment_id":"1328","attachment_url":"http:\/\/localhost:8081\/kat\/wp-content\/uploads\/2019\/05\/logo-1x.png"}
+[23:02:46 UTC] [INFO] success | Context: {"url":"https:\/\/websitedemos.net\/travel-08\/wp-content\/uploads\/sites\/698\/2019\/05\/logo-1x.png","attachment_id":"1328"}
+[23:02:47 UTC] [INFO] success | Context: {"url":"https:\/\/websitedemos.net\/travel-08\/wp-content\/uploads\/sites\/698\/2019\/05\/logo-1x.png","attachment_id":"1328","logo_url":"http:\/\/localhost:8081\/kat\/wp-content\/uploads\/2019\/05\/logo-1x.png"}
+[23:02:47 UTC] [INFO] Processing option | Context: {"option_name":"nav_menu_locations"}
+[23:02:47 UTC] [INFO] Setting navigation menu locations | Context: {"menu_count":1}
+[23:02:47 UTC] [INFO] info | Context: {"total_locations":1}
+[23:02:47 UTC] [INFO] info | Context: {"location":"primary","slug":"primary-menu","menu_id":9}
+[23:02:47 UTC] [INFO] success | Context: {"successful_mappings":1,"failed_locations":[],"total_locations":1}
+[23:02:47 UTC] [INFO] Processing option | Context: {"option_name":"show_on_front"}
+[23:02:47 UTC] [INFO] Updating standard option | Context: {"option_name":"show_on_front"}
+[23:02:47 UTC] [INFO] Processing option | Context: {"option_name":"page_on_front"}
+[23:02:47 UTC] [INFO] Updating page ID option | Context: {"option_name":"page_on_front","option_value":"Home"}
+[23:02:47 UTC] [INFO] info | Context: {"option_name":"page_on_front","option_value":"Home"}
+[23:02:47 UTC] [INFO] success | Context: {"option_name":"page_on_front","page_title":"Home","page_id":1718}
+[23:02:47 UTC] [INFO] Processing option | Context: {"option_name":"page_for_posts"}
+[23:02:47 UTC] [INFO] Updating page ID option | Context: {"option_name":"page_for_posts","option_value":""}
+[23:02:47 UTC] [INFO] warning | Context: {"option_name":"page_for_posts"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_enabled_icons"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_enabled_modules"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_post_types"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_color_presets"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_services"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_settings"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_user_access"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_enabled_templates"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_container_width"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_cpt_support"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_css_print_method"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_default_generic_fonts"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_disable_color_schemes"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_disable_typography_schemes"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_editor_break_lines"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_exclude_user_roles"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_global_image_lightbox"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_page_title_selector"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_scheme_color"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_scheme_color-picker]"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_scheme_typography"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_space_between_widgets"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_stretched_section_container"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_load_fa4_shim"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_active_kit"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_experiment-container"}
+[23:02:47 UTC] [INFO] Processing option | Context: {"option_name":"elementor_install_history"}
+[23:02:47 UTC] [INFO] Updating standard option | Context: {"option_name":"elementor_install_history"}
+[23:02:47 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_shop_page_title"}
+[23:02:47 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_shop_page_title"}
+[23:02:47 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_cart_page_title"}
+[23:02:47 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_cart_page_title"}
+[23:02:47 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_checkout_page_title"}
+[23:02:47 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_checkout_page_title"}
+[23:02:47 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_myaccount_page_title"}
+[23:02:47 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_myaccount_page_title"}
+[23:02:47 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_edit_address_page_title"}
+[23:02:47 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_edit_address_page_title"}
+[23:02:47 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_view_order_page_title"}
+[23:02:47 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_view_order_page_title"}
+[23:02:47 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_change_password_page_title"}
+[23:02:47 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_change_password_page_title"}
+[23:02:47 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_logout_page_title"}
+[23:02:47 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_logout_page_title"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"woocommerce_enable_guest_checkout"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"woocommerce_enable_checkout_login_reminder"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"woocommerce_enable_signup_and_login_from_checkout"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"woocommerce_enable_myaccount_registration"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"woocommerce_registration_generate_username"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"edd_settings"}
+[23:02:47 UTC] [INFO] Processing option | Context: {"option_name":"wpforms_settings"}
+[23:02:47 UTC] [INFO] Updating standard option | Context: {"option_name":"wpforms_settings"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"learndash_settings_theme_ld30"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"learndash_settings_courses_themes"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"srfm_general_settings_options"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"get_default_dynamic_block_option"}
+[23:02:47 UTC] [INFO] Processing option | Context: {"option_name":"srfm_default_dynamic_block_option"}
+[23:02:47 UTC] [INFO] Updating standard option | Context: {"option_name":"srfm_default_dynamic_block_option"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"srfm_email_summary_settings_options"}
+[23:02:47 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"srfm_security_settings_options"}
+[23:02:48 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"cfvsw_global"}
+[23:02:48 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"cfvsw_shop"}
+[23:02:48 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"cfvsw_style"}
+[23:02:48 UTC] [INFO] Processing option | Context: {"option_name":"astra-color-palettes"}
+[23:02:48 UTC] [INFO] Updating standard option | Context: {"option_name":"astra-color-palettes"}
+[23:02:48 UTC] [INFO] Processing option | Context: {"option_name":"astra-typography-presets"}
+[23:02:48 UTC] [INFO] Updating standard option | Context: {"option_name":"astra-typography-presets"}
+[23:02:48 UTC] [INFO] Running st_importer_import_site_options action
+[23:02:48 UTC] [INFO] Processing site options import - Total options: 62
+[23:02:48 UTC] [INFO] Updated option: woocommerce_product_attributes
+[23:02:48 UTC] [INFO] Updated option: woocommerce_product_cat_list
+[23:02:48 UTC] [INFO] Processing WooCommerce product categories - Total: 0
+[23:02:48 UTC] [SUCCESS] WooCommerce product categories processed successfully
+[23:02:48 UTC] [INFO] Inserting custom logo from URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/logo-1x.png
+[23:02:48 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/logo-1x.png
+[23:02:48 UTC] [INFO] Image already exists in media library (ID: 1328), skipping download
+[23:02:48 UTC] [SUCCESS] Custom logo set successfully - ID: 1328
+[23:02:48 UTC] [INFO] Setting nav menu locations - Total menus: 1
+[23:02:48 UTC] [INFO] Menu location 'primary' set to term ID: 9
+[23:02:48 UTC] [SUCCESS] Nav menu locations updated successfully
+[23:02:48 UTC] [INFO] Updated option: show_on_front | Context: "page"
+[23:02:48 UTC] [INFO] Updating page ID for option: page_on_front with value: Home
+[23:02:48 UTC] [INFO] Page ID updated for page_on_front: 1718
+[23:02:48 UTC] [INFO] Updating page ID for option: page_for_posts with value: 
+[23:02:48 UTC] [INFO] Updated option: elementor_install_history | Context: {"3.29.1":1749209599}
+[23:02:48 UTC] [INFO] Updating WooCommerce page ID for option: woocommerce_shop_page_title with value: 
+[23:02:48 UTC] [INFO] Updating page ID for option: woocommerce_shop_page_id with value: 
+[23:02:48 UTC] [INFO] Updating WooCommerce page ID for option: woocommerce_cart_page_title with value: 
+[23:02:48 UTC] [INFO] Updating page ID for option: woocommerce_cart_page_id with value: 
+[23:02:48 UTC] [INFO] Updating WooCommerce page ID for option: woocommerce_checkout_page_title with value: 
+[23:02:48 UTC] [INFO] Updating page ID for option: woocommerce_checkout_page_id with value: 
+[23:02:48 UTC] [INFO] Updating WooCommerce page ID for option: woocommerce_myaccount_page_title with value: 
+[23:02:48 UTC] [INFO] Updating page ID for option: woocommerce_myaccount_page_id with value: 
+[23:02:48 UTC] [INFO] Updating WooCommerce page ID for option: woocommerce_edit_address_page_title with value: 
+[23:02:48 UTC] [INFO] Updating page ID for option: woocommerce_edit_address_page_id with value: 
+[23:02:48 UTC] [INFO] Updating WooCommerce page ID for option: woocommerce_view_order_page_title with value: 
+[23:02:48 UTC] [INFO] Updating page ID for option: woocommerce_view_order_page_id with value: 
+[23:02:48 UTC] [INFO] Updating WooCommerce page ID for option: woocommerce_change_password_page_title with value: 
+[23:02:48 UTC] [INFO] Updating page ID for option: woocommerce_change_password_page_id with value: 
+[23:02:48 UTC] [INFO] Updating WooCommerce page ID for option: woocommerce_logout_page_title with value: 
+[23:02:48 UTC] [INFO] Updating page ID for option: woocommerce_logout_page_id with value: 
+[23:02:48 UTC] [INFO] Updated option: wpforms_settings | Context: {"disable-css":"2","global-assets":false,"gdpr":false,"modern-markup":"0","modern-markup-is-set":true}
+[23:02:48 UTC] [INFO] Updated option: srfm_default_dynamic_block_option | Context: {"srfm_url_block_required_text":"This field is required.","srfm_input_block_required_text":"This field is required.","srfm_input_block_unique_text":"Value needs to be unique.","srfm_address_block_required_text":"This field is required.","srfm_phone_block_required_text":"This field is required.","srfm_phone_block_unique_text":"Value needs to be unique.","srfm_number_block_required_text":"This field is required.","srfm_textarea_block_required_text":"This field is required.","srfm_multi_choice_block_required_text":"This field is required.","srfm_checkbox_block_required_text":"This field is required.","srfm_gdpr_block_required_text":"This field is required.","srfm_email_block_required_text":"This field is required.","srfm_email_block_unique_text":"Value needs to be unique.","srfm_dropdown_block_required_text":"This field is required.","srfm_rating_block_required_text":"This field is required.","srfm_valid_phone_number":"Please enter a valid phone number.","srfm_valid_url":"Please enter a valid URL.","srfm_confirm_email_same":"Confirmation email does not match.","srfm_valid_email":"Please enter a valid email address.","srfm_input_min_value":"Minimum value is %s","srfm_input_max_value":"Maximum value is %s","srfm_dropdown_min_selections":"Minimum %s selections are required","srfm_dropdown_max_selections":"Maximum %s selections are allowed","srfm_multi_choice_min_selections":"Minimum %s selections are required","srfm_multi_choice_max_selections":"Maximum %s selections are allowed"}
+[23:02:48 UTC] [INFO] Updated option: astra-color-palettes | Context: {"currentPalette":"palette_1","palettes":{"palette_1":["#ef4297","#ee137d","#0a0005","#41474c","#f3f3f3","#ffffff","rgba(10,0,5,0.7)","#0a0005","#BFD1FF"],"palette_2":["#0274be","#3a3a3a","#3a3a3a","#4B4F58","#f9f9f9","#ffffff","rgba(0,0,0,0.64)","#424242","#000000"],"palette_3":["#0274be","#3a3a3a","#3a3a3a","#4B4F58","#f9f9f9","#ffffff","rgba(0,0,0,0.7)","#424242","#000000"],"palette_4":["#0085FF","#0177E3","#FFFFFF","#E7F6FF","#212A37","#0F172A","#4F5B62","#070614","#222222"]},"flag":false,"presets":{"Oak":["#0067FF","#005EE9","#0F172A","#364151","#E7F6FF","#FFFFFF","#D1DAE5","#070614","#222222"],"Viola":["#6528F7","#5511F8","#0F172A","#454F5E","#F2F0FE","#FFFFFF","#D8D8F5","#0D0614","#222222"],"Cedar":["#DD183B","#CC1939","#0F172A","#3A3A3A","#FFEDE6","#FFFFFF","#FFD1BF","#140609","#222222"],"Willow":["#54B435","#379237","#0F172A","#2F3B40","#EDFBE2","#FFFFFF","#D5EAD8","#0C1406","#222222"],"Lily":["#DCA54A","#D09A40","#0F172A","#4A4A4A","#FAF5E5","#FFFFFF","#F0E6C5","#141004","#222222"],"Rose":["#FB5FAB","#EA559D","#0F172A","#454F5E","#FCEEF5","#FFFFFF","#FAD8E9","#140610","#222222"],"Sage":["#1B9C85","#178E79","#0F172A","#454F5E","#EDF6EE","#FFFFFF","#D4F3D7","#06140C","#222222"],"Flare":["#FD9800","#E98C00","#0F172A","#454F5E","#FEF9E1","#FFFFFF","#F9F0C8","#141006","#222222"],"Maple":["#FF6210","#F15808","#1C0D0A","#353535","#FEF1E4","#FFFFFF","#E5D7D1","#140B06","#222222"],"Birch":["#737880","#65696F","#151616","#393C40","#F6F6F6","#FFFFFF","#F1F0F0","#232529","#222222"],"Dark":["#0085FF","#0177E3","#FFFFFF","#E7F6FF","#212A37","#0F172A","#4F5B62","#070614","#222222"]}}
+[23:02:48 UTC] [INFO] Updated option: astra-typography-presets
+[23:02:48 UTC] [SUCCESS] Classic templates options import completed successfully
+[23:02:48 UTC] [SUCCESS] Site options import completed successfully | Context: {"processed_count":21,"skipped_count":41,"total_count":62}
+[23:02:48 UTC] [SUCCESS] Site options Imported!
+[23:02:50 UTC] [INFO] Image subsizes deferral enabled for import
+[23:02:52 UTC] [INFO] Image subsizes deferral enabled for import
+[23:02:53 UTC] [INFO] ---
+
+[23:02:53 UTC] [INFO] Starting import widgets
+[23:02:53 UTC] [INFO] Importing widgets
+[23:02:53 UTC] [INFO] Starting widgets import
+[23:02:53 UTC] [INFO] Processing widget data | Context: {"data_type":"string","widgets_data_type":"string"}
+[23:02:53 UTC] [INFO] Parsing widget data from JSON string
+[23:02:53 UTC] [INFO] Importing widget data via ST_Widget_Importer
+[23:02:53 UTC] [INFO] Starting widget import process
+[23:02:53 UTC] [INFO] Checking available widgets | Context: {"widget_control_count":23}
+[23:02:53 UTC] [INFO] Widget availability check completed | Context: {"available_widget_count":19,"available_widgets":["pages","calendar","archives","media_audio","media_image","media_gallery","media_video","meta","search","text","categories","recent-posts","recent-comments","rss","tag_cloud","nav_menu","custom_html","block","wpforms-widget"]}
+[23:02:53 UTC] [INFO] Loaded widget configuration | Context: {"available_widget_types":19,"sidebar_count":3}
+[23:02:53 UTC] [INFO] Processing sidebars from import data | Context: {"sidebar_count_in_data":2}
+[23:02:53 UTC] [INFO] Processing sidebar: sidebar-1 | Context: {"sidebar_name":"Main Sidebar","widget_count":6,"availability":"available"}
+[23:02:53 UTC] [INFO] Processing widget: search-2 | Context: {"widget_type":"search","instance_id":"2","sidebar_id":"sidebar-1"}
+[23:02:53 UTC] [INFO] Widget data formatted and saved: search | Context: {"widget_type":"search","instance_count":2,"update_result":true}
+[23:02:53 UTC] [SUCCESS] Widget imported successfully: search-1 | Context: {"widget_type":"search","new_instance_id":"search-1","sidebar_id":"sidebar-1","widget_title":"No Title"}
+[23:02:53 UTC] [INFO] Processing widget: recent-posts-2 | Context: {"widget_type":"recent-posts","instance_id":"2","sidebar_id":"sidebar-1"}
+[23:02:53 UTC] [INFO] Widget data formatted and saved: recent-posts | Context: {"widget_type":"recent-posts","instance_count":2,"update_result":true}
+[23:02:53 UTC] [SUCCESS] Widget imported successfully: recent-posts-1 | Context: {"widget_type":"recent-posts","new_instance_id":"recent-posts-1","sidebar_id":"sidebar-1","widget_title":"No Title"}
+[23:02:53 UTC] [INFO] Processing widget: recent-comments-2 | Context: {"widget_type":"recent-comments","instance_id":"2","sidebar_id":"sidebar-1"}
+[23:02:53 UTC] [INFO] Widget data formatted and saved: recent-comments | Context: {"widget_type":"recent-comments","instance_count":2,"update_result":true}
+[23:02:53 UTC] [SUCCESS] Widget imported successfully: recent-comments-1 | Context: {"widget_type":"recent-comments","new_instance_id":"recent-comments-1","sidebar_id":"sidebar-1","widget_title":"No Title"}
+[23:02:53 UTC] [INFO] Processing widget: archives-2 | Context: {"widget_type":"archives","instance_id":"2","sidebar_id":"sidebar-1"}
+[23:02:53 UTC] [INFO] Widget data formatted and saved: archives | Context: {"widget_type":"archives","instance_count":2,"update_result":true}
+[23:02:53 UTC] [SUCCESS] Widget imported successfully: archives-1 | Context: {"widget_type":"archives","new_instance_id":"archives-1","sidebar_id":"sidebar-1","widget_title":"No Title"}
+[23:02:53 UTC] [INFO] Processing widget: categories-2 | Context: {"widget_type":"categories","instance_id":"2","sidebar_id":"sidebar-1"}
+[23:02:53 UTC] [INFO] Widget data formatted and saved: categories | Context: {"widget_type":"categories","instance_count":2,"update_result":true}
+[23:02:53 UTC] [SUCCESS] Widget imported successfully: categories-1 | Context: {"widget_type":"categories","new_instance_id":"categories-1","sidebar_id":"sidebar-1","widget_title":"No Title"}
+[23:02:53 UTC] [INFO] Processing widget: meta-2 | Context: {"widget_type":"meta","instance_id":"2","sidebar_id":"sidebar-1"}
+[23:02:53 UTC] [INFO] Widget data formatted and saved: meta | Context: {"widget_type":"meta","instance_count":2,"update_result":true}
+[23:02:53 UTC] [SUCCESS] Widget imported successfully: meta-1 | Context: {"widget_type":"meta","new_instance_id":"meta-1","sidebar_id":"sidebar-1","widget_title":"No Title"}
+[23:02:53 UTC] [INFO] Processing sidebar: footer-widget-1 | Context: {"sidebar_name":"Footer Builder Widget 1","widget_count":2,"availability":"available"}
+[23:02:53 UTC] [INFO] Processing widget: text-3 | Context: {"widget_type":"text","instance_id":"3","sidebar_id":"footer-widget-1"}
+[23:02:53 UTC] [INFO] Widget data formatted and saved: text | Context: {"widget_type":"text","instance_count":2,"update_result":true}
+[23:02:53 UTC] [SUCCESS] Widget imported successfully: text-1 | Context: {"widget_type":"text","new_instance_id":"text-1","sidebar_id":"footer-widget-1","widget_title":"No Title"}
+[23:02:53 UTC] [INFO] Processing widget: media_image-3 | Context: {"widget_type":"media_image","instance_id":"3","sidebar_id":"footer-widget-1"}
+[23:02:53 UTC] [INFO] Widget data formatted and saved: media_image | Context: {"widget_type":"media_image","instance_count":2,"update_result":true}
+[23:02:53 UTC] [SUCCESS] Widget imported successfully: media_image-1 | Context: {"widget_type":"media_image","new_instance_id":"media_image-1","sidebar_id":"footer-widget-1","widget_title":"No Title"}
+[23:02:54 UTC] [INFO] Widget import process completed | Context: {"total_sidebars_processed":2,"successful_imports":8,"warnings":0,"errors":0,"total_widgets_processed":8}
+[23:02:54 UTC] [INFO] Retrieving current sidebars and widgets
+[23:02:54 UTC] [INFO] Backing up old widgets data | Context: {"sidebars_count":9}
+[23:02:54 UTC] [SUCCESS] Widgets import completed successfully
+[23:02:54 UTC] [SUCCESS] Widget Imported!
+[23:02:54 UTC] [INFO] Image subsizes deferral enabled for import
+[23:02:57 UTC] [INFO] Image subsizes deferral enabled for import
+[23:02:59 UTC] [INFO] ---
+
+[23:02:59 UTC] [INFO] Setting site data: site-colors
+[23:03:02 UTC] [INFO] Image subsizes deferral enabled for import
+[23:03:04 UTC] [INFO] ---
+
+[23:03:04 UTC] [INFO] Setting site data: site-typography
+[23:03:07 UTC] [INFO] Image subsizes deferral enabled for import
+[23:03:09 UTC] [INFO] ---
+
+[23:03:09 UTC] [INFO] Starting import end process
+[23:03:09 UTC] [INFO] Finalizing import process
+[23:03:09 UTC] [INFO] Setting permalink structure to post name
+[23:03:09 UTC] [INFO] Executing import complete actions
+[23:03:09 UTC] [INFO] Batch processing started
+[23:03:09 UTC] [INFO] Batch processing queue created | Context: {"total_classes":10,"attachment_count":47,"has_images":true}
+[23:03:10 UTC] [INFO] Batch processing queue dispatched to background
+[23:03:10 UTC] [INFO] Batch Process Started..
+[23:03:10 UTC] [INFO] Starter Templates - Importing Images for Blog name 'Tourism' (1)
+[23:03:11 UTC] [SUCCESS] Import completed successfully!
+[23:03:14 UTC] [INFO] Gutenberg batch processing started
+[23:03:14 UTC] [INFO] Gutenberg posts retrieved for processing | Context: {"post_count":12,"post_types":"page, post, wp_block, wp_template, wp_navigation, wp_template_part, wp_global_styles, sc_form, spectra-popup, sfwd-courses, sfwd-lessons, sfwd-topic, sfwd-quiz, sfwd-certificates, sfwd-assignment"}
+[23:03:14 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":1944}
+[23:03:14 UTC] [INFO] Replacing taxonomy category IDs in post content | Context: {"post_id":1944,"mappings_count":2}
+[23:03:14 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":1944}
+[23:03:14 UTC] [INFO] Starting link extraction and replacement process
+[23:03:14 UTC] [INFO] Links discovered in content | Context: {"total_links":0}
+[23:03:14 UTC] [INFO] No links found in content, skipping replacement
+[23:03:14 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":1944}
+[23:03:14 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":1944}
+[23:03:14 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":740}
+[23:03:14 UTC] [INFO] Replacing taxonomy category IDs in post content | Context: {"post_id":740,"mappings_count":2}
+[23:03:14 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":740}
+[23:03:14 UTC] [INFO] Starting link extraction and replacement process
+[23:03:14 UTC] [INFO] Links discovered in content | Context: {"total_links":1}
+[23:03:14 UTC] [INFO] Downloading images through ST_Image_Importer | Context: {"image_count":1}
+[23:03:14 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2018/12/img03-free-img-1024x427.jpg
+[23:03:14 UTC] [INFO] Image already exists in media library (ID: 1653), skipping download
+[23:03:14 UTC] [INFO] Starting link replacements in content | Context: {"replacements_count":1}
+[23:03:14 UTC] [SUCCESS] Link replacement process completed | Context: {"total_replacements":1}
+[23:03:14 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":740}
+[23:03:15 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":740}
+[23:03:15 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":914}
+[23:03:15 UTC] [INFO] Replacing taxonomy category IDs in post content | Context: {"post_id":914,"mappings_count":2}
+[23:03:15 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":914}
+[23:03:15 UTC] [INFO] Starting link extraction and replacement process
+[23:03:15 UTC] [INFO] Links discovered in content | Context: {"total_links":0}
+[23:03:15 UTC] [INFO] No links found in content, skipping replacement
+[23:03:15 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":914}
+[23:03:15 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":914}
+[23:03:15 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":1720}
+[23:03:15 UTC] [INFO] Replacing taxonomy category IDs in post content | Context: {"post_id":1720,"mappings_count":2}
+[23:03:15 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":1720}
+[23:03:15 UTC] [INFO] Starting link extraction and replacement process
+[23:03:15 UTC] [INFO] Links discovered in content | Context: {"total_links":21}
+[23:03:16 UTC] [INFO] Downloading images through ST_Image_Importer | Context: {"image_count":10}
+[23:03:16 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2020/02/about-banner.jpg
+[23:03:16 UTC] [INFO] Image already exists in media library (ID: 1694), skipping download
+[23:03:16 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-includes/images/media/default.png
+[23:03:16 UTC] [INFO] Downloading image from remote URL: https://websitedemos.net/travel-08/wp-includes/images/media/default.png
+[23:03:16 UTC] [INFO] Successfully downloaded image, preparing to upload: default.png
+[23:03:16 UTC] [INFO] Image uploaded successfully: http://localhost:8081/kat/wp-content/uploads/2026/06/default.png
+[23:03:16 UTC] [INFO] Attachment post created with ID: 2199
+[23:03:16 UTC] [INFO] Generating attachment metadata for attachment ID: 2199
+[23:03:16 UTC] [INFO] Attachment metadata generated and saved for attachment ID: 2199
+[23:03:16 UTC] [INFO] Image import completed successfully - ID: 2199, URL: http://localhost:8081/kat/wp-content/uploads/2026/06/default.png
+[23:03:16 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2020/02/about-banner-150x150.jpg
+[23:03:16 UTC] [INFO] Image already exists in media library (ID: 1694), skipping download
+[23:03:16 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2020/02/about-banner-300x113.jpg
+[23:03:16 UTC] [INFO] Image already exists in media library (ID: 1694), skipping download
+[23:03:16 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2020/02/about-banner-1024x384.jpg
+[23:03:17 UTC] [INFO] Image already exists in media library (ID: 1694), skipping download
+[23:03:17 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2020/02/traveller-about.jpg
+[23:03:17 UTC] [INFO] Image already exists in media library (ID: 1696), skipping download
+[23:03:17 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/sc01-free-img.jpg
+[23:03:17 UTC] [INFO] Image already exists in media library (ID: 1296), skipping download
+[23:03:17 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/sc01-free-img-150x150.jpg
+[23:03:17 UTC] [INFO] Image already exists in media library (ID: 1296), skipping download
+[23:03:17 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/sc01-free-img-300x141.jpg
+[23:03:17 UTC] [INFO] Image already exists in media library (ID: 1296), skipping download
+[23:03:17 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/sc01-free-img-1024x480.jpg
+[23:03:17 UTC] [INFO] Image already exists in media library (ID: 1296), skipping download
+[23:03:17 UTC] [INFO] Starting link replacements in content | Context: {"replacements_count":21}
+[23:03:17 UTC] [SUCCESS] Link replacement process completed | Context: {"total_replacements":21}
+[23:03:17 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":1720}
+[23:03:17 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":1720}
+[23:03:17 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":1722}
+[23:03:18 UTC] [INFO] Replacing taxonomy category IDs in post content | Context: {"post_id":1722,"mappings_count":2}
+[23:03:18 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":1722}
+[23:03:18 UTC] [INFO] Starting link extraction and replacement process
+[23:03:18 UTC] [INFO] Links discovered in content | Context: {"total_links":8}
+[23:03:18 UTC] [INFO] Downloading images through ST_Image_Importer | Context: {"image_count":5}
+[23:03:18 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2020/02/blog-banner-free-img.jpg
+[23:03:18 UTC] [INFO] Image already exists in media library (ID: 1701), skipping download
+[23:03:18 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-includes/images/media/default.png
+[23:03:18 UTC] [INFO] Image already exists in media library (ID: 2199), skipping download
+[23:03:18 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2020/02/blog-banner-free-img-150x150.jpg
+[23:03:18 UTC] [INFO] Image already exists in media library (ID: 1701), skipping download
+[23:03:18 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2020/02/blog-banner-free-img-300x113.jpg
+[23:03:18 UTC] [INFO] Image already exists in media library (ID: 1701), skipping download
+[23:03:18 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2020/02/blog-banner-free-img-1024x384.jpg
+[23:03:18 UTC] [INFO] Import process completed. Cleaning up log file option.
+[23:03:18 UTC] [INFO] Image already exists in media library (ID: 1701), skipping download
+[23:03:19 UTC] [INFO] Starting link replacements in content | Context: {"replacements_count":8}
+[23:03:19 UTC] [SUCCESS] Link replacement process completed | Context: {"total_replacements":8}
+[23:03:19 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":1722}
+[23:03:19 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":1722}
+[23:03:19 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":1724}
+[23:03:19 UTC] [INFO] Replacing taxonomy category IDs in post content | Context: {"post_id":1724,"mappings_count":2}
+[23:03:19 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":1724}
+[23:03:19 UTC] [INFO] Starting link extraction and replacement process
+[23:03:20 UTC] [INFO] Links discovered in content | Context: {"total_links":54}
+[23:03:20 UTC] [INFO] Downloading images through ST_Image_Importer | Context: {"image_count":33}
+[23:03:20 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2020/02/destination-banner-free-img.jpg
+[23:03:20 UTC] [INFO] Image already exists in media library (ID: 1707), skipping download
+[23:03:20 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-includes/images/media/default.png
+[23:03:20 UTC] [INFO] Image already exists in media library (ID: 2199), skipping download
+[23:03:20 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2020/02/destination-banner-free-img-150x150.jpg
+[23:03:20 UTC] [INFO] Image already exists in media library (ID: 1707), skipping download
+[23:03:20 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2020/02/destination-banner-free-img-300x113.jpg
+[23:03:20 UTC] [INFO] Image already exists in media library (ID: 1707), skipping download
+[23:03:20 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2020/02/destination-banner-free-img-1024x384.jpg
+[23:03:20 UTC] [INFO] Image already exists in media library (ID: 1707), skipping download
+[23:03:20 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/af04-free-img.jpg
+[23:03:20 UTC] [INFO] Image already exists in media library (ID: 857), skipping download
+[23:03:20 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-includes/images/media/default.svg
+[23:03:20 UTC] [INFO] Downloading image from remote URL: https://websitedemos.net/travel-08/wp-includes/images/media/default.svg
+[23:03:21 UTC] [INFO] Successfully downloaded image, preparing to upload: default.svg
+[23:03:21 UTC] [INFO] Image uploaded successfully: http://localhost:8081/kat/wp-content/uploads/2026/06/default.svg
+[23:03:21 UTC] [INFO] Attachment post created with ID: 2204
+[23:03:21 UTC] [INFO] Generating attachment metadata for attachment ID: 2204
+[23:03:21 UTC] [INFO] Attachment metadata generated and saved for attachment ID: 2204
+[23:03:21 UTC] [INFO] Image import completed successfully - ID: 2204, URL: http://localhost:8081/kat/wp-content/uploads/2026/06/default.svg
+[23:03:21 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/af04-free-img-150x150.jpg
+[23:03:21 UTC] [INFO] Image already exists in media library (ID: 857), skipping download
+[23:03:21 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/af04-free-img-250x300.jpg
+[23:03:21 UTC] [INFO] Image already exists in media library (ID: 857), skipping download
+[23:03:21 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/af03-free-img.jpg
+[23:03:21 UTC] [INFO] Image already exists in media library (ID: 858), skipping download
+[23:03:21 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/af03-free-img-150x150.jpg
+[23:03:21 UTC] [INFO] Image already exists in media library (ID: 858), skipping download
+[23:03:21 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/af03-free-img-250x300.jpg
+[23:03:21 UTC] [INFO] Image already exists in media library (ID: 858), skipping download
+[23:03:21 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/af05-free-img.jpg
+[23:03:21 UTC] [INFO] Image already exists in media library (ID: 855), skipping download
+[23:03:21 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/af05-free-img-150x150.jpg
+[23:03:21 UTC] [INFO] Image already exists in media library (ID: 855), skipping download
+[23:03:21 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/af05-free-img-250x300.jpg
+[23:03:21 UTC] [INFO] Image already exists in media library (ID: 855), skipping download
+[23:03:21 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/oce0-free-img.jpg
+[23:03:21 UTC] [INFO] Image already exists in media library (ID: 905), skipping download
+[23:03:21 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/oce0-free-img-150x150.jpg
+[23:03:21 UTC] [INFO] Image already exists in media library (ID: 905), skipping download
+[23:03:21 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/oce0-free-img-250x300.jpg
+[23:03:21 UTC] [INFO] Image already exists in media library (ID: 905), skipping download
+[23:03:21 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/oce03.jpg
+[23:03:21 UTC] [INFO] Image already exists in media library (ID: 908), skipping download
+[23:03:21 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/oce03-150x150.jpg
+[23:03:21 UTC] [INFO] Image already exists in media library (ID: 908), skipping download
+[23:03:21 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/oce03-250x300.jpg
+[23:03:21 UTC] [INFO] Image already exists in media library (ID: 908), skipping download
+[23:03:21 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/oce02-free-img.jpg
+[23:03:21 UTC] [INFO] Image already exists in media library (ID: 906), skipping download
+[23:03:21 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/oce02-free-img-150x150.jpg
+[23:03:21 UTC] [INFO] Image already exists in media library (ID: 906), skipping download
+[23:03:21 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/oce02-free-img-250x300.jpg
+[23:03:21 UTC] [INFO] Image already exists in media library (ID: 906), skipping download
+[23:03:21 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/cb01-free-img.jpg
+[23:03:21 UTC] [INFO] Image already exists in media library (ID: 1128), skipping download
+[23:03:21 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/cb01-free-img-150x150.jpg
+[23:03:21 UTC] [INFO] Image already exists in media library (ID: 1128), skipping download
+[23:03:21 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/cb01-free-img-250x300.jpg
+[23:03:21 UTC] [INFO] Image already exists in media library (ID: 1128), skipping download
+[23:03:21 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/cb02-free-img.jpg
+[23:03:21 UTC] [INFO] Image already exists in media library (ID: 1129), skipping download
+[23:03:22 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/cb02-free-img-150x150.jpg
+[23:03:22 UTC] [INFO] Image already exists in media library (ID: 1129), skipping download
+[23:03:22 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/cb02-free-img-250x300.jpg
+[23:03:22 UTC] [INFO] Image already exists in media library (ID: 1129), skipping download
+[23:03:22 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/cb03-free-img.jpg
+[23:03:22 UTC] [INFO] Image already exists in media library (ID: 1130), skipping download
+[23:03:22 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/cb03-free-img-150x150.jpg
+[23:03:22 UTC] [INFO] Image already exists in media library (ID: 1130), skipping download
+[23:03:22 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/cb03-free-img-250x300.jpg
+[23:03:22 UTC] [INFO] Image already exists in media library (ID: 1130), skipping download
+[23:03:22 UTC] [INFO] Starting link replacements in content | Context: {"replacements_count":54}
+[23:03:22 UTC] [SUCCESS] Link replacement process completed | Context: {"total_replacements":54}
+[23:03:22 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":1724}
+[23:03:22 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":1724}
+[23:03:22 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":739}
+[23:03:22 UTC] [INFO] Replacing taxonomy category IDs in post content | Context: {"post_id":739,"mappings_count":2}
+[23:03:22 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":739}
+[23:03:22 UTC] [INFO] Starting link extraction and replacement process
+[23:03:22 UTC] [INFO] Links discovered in content | Context: {"total_links":1}
+[23:03:23 UTC] [INFO] Downloading images through ST_Image_Importer | Context: {"image_count":1}
+[23:03:23 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2018/12/hdgirl-free-img-1024x384.jpg
+[23:03:23 UTC] [INFO] Image already exists in media library (ID: 1648), skipping download
+[23:03:23 UTC] [INFO] Starting link replacements in content | Context: {"replacements_count":1}
+[23:03:23 UTC] [SUCCESS] Link replacement process completed | Context: {"total_replacements":1}
+[23:03:23 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":739}
+[23:03:23 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":739}
+[23:03:23 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":1718}
+[23:03:23 UTC] [INFO] Replacing taxonomy category IDs in post content | Context: {"post_id":1718,"mappings_count":2}
+[23:03:23 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":1718}
+[23:03:24 UTC] [INFO] Starting link extraction and replacement process
+[23:03:24 UTC] [INFO] Links discovered in content | Context: {"total_links":56}
+[23:03:24 UTC] [INFO] Downloading images through ST_Image_Importer | Context: {"image_count":37}
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2020/02/travel-hero-img.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 1689), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-includes/images/media/default.png
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 2199), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2020/02/travel-hero-img-150x150.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 1689), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2020/02/travel-hero-img-300x169.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 1689), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2020/02/travel-hero-img-1024x576.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 1689), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2020/02/traveller-free-img.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 1692), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/logo-1x-300x97.png
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 1328), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/sc01-free-img.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 1296), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/sc01-free-img-150x150.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 1296), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/sc01-free-img-300x141.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 1296), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/sc01-free-img-1024x480.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 1296), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/des02-free-img.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 667), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/des02-free-img-150x150.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 667), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/des02-free-img-235x300.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 667), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/des01-free-img.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 666), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/des01-free-img-150x150.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 666), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/des01-free-img-235x300.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 666), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/des04-free-img.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 669), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/des04-free-img-150x150.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 669), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/des04-free-img-235x300.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 669), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/des03-free-img.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 668), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/des03-free-img-150x150.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 668), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/des03-free-img-235x300.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 668), skipping download
+[23:03:24 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/auth01-free-img.jpg
+[23:03:24 UTC] [INFO] Image already exists in media library (ID: 1088), skipping download
+[23:03:25 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/auth01-free-img-150x150.jpg
+[23:03:25 UTC] [INFO] Image already exists in media library (ID: 1088), skipping download
+[23:03:25 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/auth01-free-img-300x300.jpg
+[23:03:25 UTC] [INFO] Image already exists in media library (ID: 1088), skipping download
+[23:03:25 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/auth03-free-img.jpg
+[23:03:25 UTC] [INFO] Image already exists in media library (ID: 1086), skipping download
+[23:03:25 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/auth03-free-img-150x150.jpg
+[23:03:25 UTC] [INFO] Image already exists in media library (ID: 1086), skipping download
+[23:03:25 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/auth03-free-img-300x300.jpg
+[23:03:25 UTC] [INFO] Image already exists in media library (ID: 1086), skipping download
+[23:03:25 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/auth02-free-img.jpg
+[23:03:25 UTC] [INFO] Image already exists in media library (ID: 1087), skipping download
+[23:03:25 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/auth02-free-img-150x150.jpg
+[23:03:25 UTC] [INFO] Image already exists in media library (ID: 1087), skipping download
+[23:03:25 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2019/05/auth02-free-img-300x300.jpg
+[23:03:25 UTC] [INFO] Image already exists in media library (ID: 1087), skipping download
+[23:03:25 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2021/03/client-logo-2.png
+[23:03:25 UTC] [INFO] Image already exists in media library (ID: 1899), skipping download
+[23:03:25 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2021/03/client-logo-1.png
+[23:03:25 UTC] [INFO] Image already exists in media library (ID: 1898), skipping download
+[23:03:25 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2021/03/client-logo-5.png
+[23:03:25 UTC] [INFO] Image already exists in media library (ID: 1897), skipping download
+[23:03:25 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2021/03/client-logo-3.png
+[23:03:25 UTC] [INFO] Image already exists in media library (ID: 1895), skipping download
+[23:03:25 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2021/03/client-logo-4.png
+[23:03:25 UTC] [INFO] Image already exists in media library (ID: 1896), skipping download
+[23:03:25 UTC] [INFO] Starting link replacements in content | Context: {"replacements_count":56}
+[23:03:25 UTC] [SUCCESS] Link replacement process completed | Context: {"total_replacements":56}
+[23:03:25 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":1718}
+[23:03:25 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":1718}
+[23:03:25 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":737}
+[23:03:25 UTC] [INFO] Replacing taxonomy category IDs in post content | Context: {"post_id":737,"mappings_count":2}
+[23:03:25 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":737}
+[23:03:26 UTC] [INFO] Starting link extraction and replacement process
+[23:03:26 UTC] [INFO] Links discovered in content | Context: {"total_links":1}
+[23:03:26 UTC] [INFO] Downloading images through ST_Image_Importer | Context: {"image_count":1}
+[23:03:26 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2020/02/about-banner-1024x384.jpg
+[23:03:26 UTC] [INFO] Image already exists in media library (ID: 1694), skipping download
+[23:03:26 UTC] [INFO] Starting link replacements in content | Context: {"replacements_count":1}
+[23:03:26 UTC] [SUCCESS] Link replacement process completed | Context: {"total_replacements":1}
+[23:03:26 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":737}
+[23:03:26 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":737}
+[23:03:26 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":738}
+[23:03:26 UTC] [INFO] Replacing taxonomy category IDs in post content | Context: {"post_id":738,"mappings_count":2}
+[23:03:26 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":738}
+[23:03:27 UTC] [INFO] Starting link extraction and replacement process
+[23:03:27 UTC] [INFO] Links discovered in content | Context: {"total_links":1}
+[23:03:27 UTC] [INFO] Downloading images through ST_Image_Importer | Context: {"image_count":1}
+[23:03:27 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2018/12/hbanner-02-free-img-1024x587.jpg
+[23:03:27 UTC] [INFO] Image already exists in media library (ID: 1646), skipping download
+[23:03:27 UTC] [INFO] Starting link replacements in content | Context: {"replacements_count":1}
+[23:03:27 UTC] [SUCCESS] Link replacement process completed | Context: {"total_replacements":1}
+[23:03:27 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":738}
+[23:03:27 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":738}
+[23:03:27 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":255}
+[23:03:27 UTC] [INFO] Replacing taxonomy category IDs in post content | Context: {"post_id":255,"mappings_count":2}
+[23:03:27 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":255}
+[23:03:27 UTC] [INFO] Starting link extraction and replacement process
+[23:03:27 UTC] [INFO] Links discovered in content | Context: {"total_links":1}
+[23:03:27 UTC] [INFO] Downloading images through ST_Image_Importer | Context: {"image_count":1}
+[23:03:27 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2018/12/hbanner04-free-img-1024x587.jpg
+[23:03:27 UTC] [INFO] Image already exists in media library (ID: 1647), skipping download
+[23:03:28 UTC] [INFO] Starting link replacements in content | Context: {"replacements_count":1}
+[23:03:28 UTC] [SUCCESS] Link replacement process completed | Context: {"total_replacements":1}
+[23:03:28 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":255}
+[23:03:28 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":255}
+[23:03:28 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":736}
+[23:03:28 UTC] [INFO] Replacing taxonomy category IDs in post content | Context: {"post_id":736,"mappings_count":2}
+[23:03:28 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":736}
+[23:03:28 UTC] [INFO] Starting link extraction and replacement process
+[23:03:28 UTC] [INFO] Links discovered in content | Context: {"total_links":1}
+[23:03:28 UTC] [INFO] Downloading images through ST_Image_Importer | Context: {"image_count":1}
+[23:03:28 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2018/12/hdgirl-free-img-1024x384.jpg
+[23:03:28 UTC] [INFO] Image already exists in media library (ID: 1648), skipping download
+[23:03:28 UTC] [INFO] Starting link replacements in content | Context: {"replacements_count":1}
+[23:03:28 UTC] [SUCCESS] Link replacement process completed | Context: {"total_replacements":1}
+[23:03:28 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":736}
+[23:03:28 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":736}
+[23:03:28 UTC] [SUCCESS] Gutenberg batch processing completed successfully | Context: {"posts_processed":12}
+[23:03:28 UTC] [INFO] Elementor batch processing started
+[23:03:29 UTC] [INFO] Elementor posts retrieved for processing | Context: {"post_count":12,"post_types":"page, post, wp_block, wp_template, wp_navigation, wp_template_part, wp_global_styles, sc_form"}
+[23:03:29 UTC] [INFO] Processing Elementor post | Context: {"post_id":1944}
+[23:03:29 UTC] [INFO] Skipping post - not an Elementor page or missing data | Context: {"post_id":1944,"has_version":false,"has_data":false}
+[23:03:29 UTC] [INFO] Processing Elementor post | Context: {"post_id":740}
+[23:03:29 UTC] [INFO] Skipping post - not an Elementor page or missing data | Context: {"post_id":740,"has_version":false,"has_data":false}
+[23:03:29 UTC] [INFO] Processing Elementor post | Context: {"post_id":914}
+[23:03:29 UTC] [INFO] Skipping post - not an Elementor page or missing data | Context: {"post_id":914,"has_version":false,"has_data":false}
+[23:03:29 UTC] [INFO] Processing Elementor post | Context: {"post_id":1720}
+[23:03:29 UTC] [INFO] Skipping post - not an Elementor page or missing data | Context: {"post_id":1720,"has_version":false,"has_data":false}
+[23:03:29 UTC] [INFO] Processing Elementor post | Context: {"post_id":1722}
+[23:03:29 UTC] [INFO] Skipping post - not an Elementor page or missing data | Context: {"post_id":1722,"has_version":false,"has_data":false}
+[23:03:29 UTC] [INFO] Processing Elementor post | Context: {"post_id":1724}
+[23:03:29 UTC] [INFO] Skipping post - not an Elementor page or missing data | Context: {"post_id":1724,"has_version":false,"has_data":false}
+[23:03:29 UTC] [INFO] Processing Elementor post | Context: {"post_id":739}
+[23:03:29 UTC] [INFO] Skipping post - not an Elementor page or missing data | Context: {"post_id":739,"has_version":false,"has_data":false}
+[23:03:29 UTC] [INFO] Processing Elementor post | Context: {"post_id":1718}
+[23:03:29 UTC] [INFO] Skipping post - not an Elementor page or missing data | Context: {"post_id":1718,"has_version":false,"has_data":false}
+[23:03:29 UTC] [INFO] Processing Elementor post | Context: {"post_id":737}
+[23:03:29 UTC] [INFO] Skipping post - not an Elementor page or missing data | Context: {"post_id":737,"has_version":false,"has_data":false}
+[23:03:29 UTC] [INFO] Processing Elementor post | Context: {"post_id":738}
+[23:03:29 UTC] [INFO] Skipping post - not an Elementor page or missing data | Context: {"post_id":738,"has_version":false,"has_data":false}
+[23:03:29 UTC] [INFO] Processing Elementor post | Context: {"post_id":255}
+[23:03:29 UTC] [INFO] Skipping post - not an Elementor page or missing data | Context: {"post_id":255,"has_version":false,"has_data":false}
+[23:03:29 UTC] [INFO] Processing Elementor post | Context: {"post_id":736}
+[23:03:29 UTC] [INFO] Skipping post - not an Elementor page or missing data | Context: {"post_id":736,"has_version":false,"has_data":false}
+[23:03:29 UTC] [SUCCESS] Elementor batch processing completed successfully | Context: {"posts_processed":12}
+[23:03:29 UTC] [INFO] Misc batch processing started
+[23:03:29 UTC] [INFO] Misc batch processing skipped (not AI template)
+[23:03:29 UTC] [INFO] Customizer image download batch processing started
+[23:03:29 UTC] [INFO] Starting customizer image processing | Context: {"customizer_options_count":2212}
+[23:03:29 UTC] [INFO] Processing customizer image | Context: {"original_url":"https:\/\/websitedemos.net\/travel-08\/wp-content\/uploads\/sites\/698\/2018\/12\/img03-free-img.jpg"}
+[23:03:29 UTC] [INFO] Starting image import for URL: https://websitedemos.net/travel-08/wp-content/uploads/sites/698/2018/12/img03-free-img.jpg
+[23:03:29 UTC] [INFO] Image already exists in media library (ID: 1653), skipping download
+[23:03:29 UTC] [SUCCESS] Customizer image processed successfully | Context: {"original_url":"https:\/\/websitedemos.net\/travel-08\/wp-content\/uploads\/sites\/698\/2018\/12\/img03-free-img.jpg","downloaded_url":"http:\/\/localhost:8081\/kat\/wp-content\/uploads\/2018\/12\/img03-free-img.jpg","image_data":{"id":"1653","url":"http:\/\/localhost:8081\/kat\/wp-content\/uploads\/2018\/12\/img03-free-img.jpg"}}
+[23:03:29 UTC] [SUCCESS] Customizer image download completed | Context: {"options_processed":2212,"images_processed_successfully":1,"images_failed":0,"total_images_attempted":1}
+[23:03:29 UTC] [SUCCESS] Customizer batch import method completed
+[23:03:29 UTC] [INFO] Starting CE image metadata processing | Context: {"total_attachments":47,"offset":10,"chunk_size":10}
+[23:03:29 UTC] [INFO] Processing CE image batch | Context: {"batch_size":10,"offset":10}
+[23:03:29 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":768,"file":"blog08.jpg"}
+[23:03:29 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":771,"file":"blog07.jpg"}
+[23:03:30 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":855,"file":"af05-free-img.jpg"}
+[23:03:30 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":856,"file":"af02-free-img.jpg"}
+[23:03:30 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":857,"file":"af04-free-img.jpg"}
+[23:03:30 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":858,"file":"af03-free-img.jpg"}
+[23:03:30 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":905,"file":"oce0-free-img.jpg"}
+[23:03:30 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":906,"file":"oce02-free-img.jpg"}
+[23:03:30 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":908,"file":"oce03.jpg"}
+[23:03:30 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":921,"file":"blog10.jpg"}
+[23:03:30 UTC] [SUCCESS] CE image batch processing completed | Context: {"successful":10,"errors":0,"new_offset":20}
+[23:03:30 UTC] [INFO] Starting CE image metadata processing | Context: {"total_attachments":47,"offset":20,"chunk_size":10}
+[23:03:30 UTC] [INFO] Processing CE image batch | Context: {"batch_size":10,"offset":20}
+[23:03:30 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1086,"file":"auth03-free-img.jpg"}
+[23:03:31 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1087,"file":"auth02-free-img.jpg"}
+[23:03:31 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1088,"file":"auth01-free-img.jpg"}
+[23:03:31 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1128,"file":"cb01-free-img.jpg"}
+[23:03:31 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1129,"file":"cb02-free-img.jpg"}
+[23:03:31 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1130,"file":"cb03-free-img.jpg"}
+[23:03:31 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1296,"file":"sc01-free-img.jpg"}
+[23:03:32 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1328,"file":"logo-1x.png"}
+[23:03:32 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1330,"file":"logo-w2x.png"}
+[23:03:32 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1617,"file":"favicon02.png"}
+[23:03:32 UTC] [SUCCESS] CE image batch processing completed | Context: {"successful":10,"errors":0,"new_offset":30}
+[23:03:32 UTC] [INFO] Starting CE image metadata processing | Context: {"total_attachments":47,"offset":30,"chunk_size":10}
+[23:03:32 UTC] [INFO] Processing CE image batch | Context: {"batch_size":10,"offset":30}
+[23:03:32 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1646,"file":"hbanner-02-free-img.jpg"}
+[23:03:33 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1647,"file":"hbanner04-free-img.jpg"}
+[23:03:34 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1648,"file":"hdgirl-free-img.jpg"}
+[23:03:35 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1653,"file":"img03-free-img.jpg"}
+[23:03:37 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1689,"file":"travel-hero-img.jpg"}
+[23:03:38 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1692,"file":"traveller-free-img.jpg"}
+[23:03:38 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1694,"file":"about-banner.jpg"}
+[23:03:39 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1696,"file":"traveller-about.jpg"}
+[23:03:39 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1701,"file":"blog-banner-free-img.jpg"}
+[23:03:40 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1707,"file":"destination-banner-free-img.jpg"}
+[23:03:40 UTC] [SUCCESS] CE image batch processing completed | Context: {"successful":10,"errors":0,"new_offset":40}
